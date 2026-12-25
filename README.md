@@ -1,6 +1,8 @@
-# Der Wang Shan Birthday Website
+# Der Wang Shan 的圣诞和生日贺卡
 
-一个可直接部署到 GitHub Pages 的静态生日祝福网页，包含透明背景卡通角色、生日蛋糕动画、花瓣效果、《Happy Birthday to You》旋律，以及电脑端和手机端自适应布局。
+打开首页即可看到给 Wangshan 的英文圣诞祝福和雪夜圣诞树。点击「Sprinkle Candy」可反复撒糖，右上角的音符可以开关音乐。启用系统的「减少动态效果」后，糖果会短暂静止显示。
+
+点击左上角的「Birthday」缩略图，进入原来的生日页。点击「开启祝福」即可看到蛋糕和花瓣动画并播放生日音乐。两页的音乐都需要用户主动开启。
 
 ## 部署到 GitHub Pages
 
@@ -13,18 +15,18 @@
 
 ## 本地预览
 
-直接双击 `index.html` 即可预览；也可运行任意静态文件服务器。
+直接双击 `index.html` 即可预览，也可在仓库根目录运行 `python3 -m http.server 3000 --bind 127.0.0.1`。无需安装依赖或构建。
 
 ## 文件说明
 
-- `index.html`：网页结构与祝福文字
-- `styles.css`：页面样式、动画和响应式布局
-- `script.js`：开启祝福、音乐播放与花瓣效果
-- `assets/`：三个透明背景卡通角色素材
-- `.github/workflows/deploy-pages.yml`：GitHub Pages 自动部署配置
+- `index.html`、`christmas.css` 和 `christmas.js` 控制圣诞页布局、飘雪、树灯与音乐。
+- `candy.js` 用 Canvas 绘制糖果和掉落动画。
+- `birthday.html`、`styles.css` 和 `script.js` 控制生日贺卡及其动画和音乐。
+- `assets/` 存放插画、标题、生日页缩略图和角色素材。
+- `.github/workflows/deploy-pages.yml` 配置 GitHub Pages 自动部署。
 
 ## 修改名字或祝福文字
 
-在 `index.html` 中搜索 `Der Wang Shan` 或中文祝福语并替换即可。蛋糕铭牌使用大写 `DER WANG SHAN`。
+圣诞页的收件人和英文祝福在 `index.html` 中，分别对应 `.recipient` 和 `.wish`。改名时请一并更新页面标题和描述。
 
-> 音乐必须由访问者点击“开启祝福”后播放，这是手机和桌面浏览器的自动播放安全规则。
+在 `birthday.html` 中搜索 `Der Wang Shan` 或中文祝福语并替换即可。蛋糕铭牌使用大写 `DER WANG SHAN`。改名后也请更新缩略图 `assets/birthday-cover.jpg`。

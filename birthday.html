@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#fce7e4">
+  <meta name="description" content="A birthday surprise for Der Wang Shan">
+  <title>Happy Birthday · Der Wang Shan</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="birthday-page" id="birthdayPage">
+    <a class="christmas-link" href="./index.html">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 12H4m7-7-7 7 7 7"/>
+      </svg>
+      返回圣诞页
+    </a>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <section class="cover" id="cover" aria-label="生日祝福封面">
+      <div class="cover-copy">
+        <p class="eyebrow">A LITTLE SURPRISE FOR</p>
+        <h1>Der Wang Shan</h1>
+        <p class="invitation">今天，所有的温柔与浪漫都为你而来</p>
+        <button class="open-button" id="openButton" type="button">
+          <span>开启祝福</span><b>♡</b>
+        </button>
+        <p class="hint">点击开启声音与惊喜</p>
+      </div>
+      <div class="hero-character">
+        <span class="doodle">make a wish ✦</span>
+        <img src="./assets/stella.png" alt="可爱的粉色卡通形象">
+      </div>
+    </section>
+
+    <section class="celebration hidden" id="celebration" aria-live="polite">
+      <button class="sound-button" id="soundButton" type="button" aria-label="暂停音乐">
+        <span class="sound-icon">♬</span><span class="sound-label">音乐播放中</span>
+      </button>
+
+      <div class="celebration-copy">
+        <p class="eyebrow">A BEAUTIFUL DAY FOR A BEAUTIFUL SOUL</p>
+        <h2>Happy Birthday</h2>
+        <h3>My Goddess</h3>
+        <p class="name">Der Wang Shan</p>
+        <p class="wish">愿新一岁的你，被爱包围，心有所愿，万事可期。<br>永远闪耀，永远做自己的女神。</p>
+      </div>
+
+      <div class="stage" aria-label="卡通朋友送来生日蛋糕">
+        <img class="friend friend-left" src="./assets/bear.png" alt="拿着烟花的小白熊">
+        <div class="cake-wrap">
+          <div class="sparkles"><i>✦</i><i>✧</i><i>✦</i></div>
+          <div class="cake" role="img" aria-label="点亮蜡烛的粉色生日蛋糕">
+            <div class="candle"><span class="flame"></span></div>
+            <div class="icing"><b>♡</b><b>♡</b><b>♡</b></div>
+            <div class="cake-body"><span>DER WANG SHAN</span></div>
+            <div class="plate"></div>
+          </div>
+        </div>
+        <img class="friend friend-right" src="./assets/dog.png" alt="开心挥手的小狗">
+        <img class="stella-gift" src="./assets/stella.png" alt="送上蛋糕的粉色卡通形象">
+      </div>
+      <p class="signature">with all the love in the world · 2026</p>
+    </section>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>

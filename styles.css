@@ -48,6 +48,15 @@ h1 { font-size:clamp(3.4rem,7.2vw,7.3rem); line-height:.87; font-weight:400; let
 .sparkles { position:absolute; inset:-15px -35px auto; display:flex; justify-content:space-between; color:#eeb662; font-size:1.5rem; animation:twinkle 1s infinite alternate; }
 .sound-button { position:absolute; right:34px; top:31px; z-index:8; border:1px solid rgba(255,255,255,.8); border-radius:99px; padding:10px 15px; background:rgba(255,255,255,.46); color:#796a9f; cursor:pointer; backdrop-filter:blur(10px); box-shadow:0 8px 25px rgba(95,76,111,.1); }
 .sound-button span { font-size:.72rem; margin-left:7px; }
+.christmas-link {
+  position:absolute; top:31px; left:34px; z-index:8;
+  display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:0 15px;
+  border:1px solid #fffc; border-radius:99px; background:#ffffff80;
+  box-shadow:0 8px 25px rgba(95,76,111,.1);
+  color:#69568e; text-decoration:none; font-size:.82rem;
+}
+.christmas-link:hover { background:#fffc; }
+.christmas-link:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
 .signature { margin:8px 0 0; color:#a293a9; font-family:Georgia,serif; font-style:italic; font-size:.76rem; letter-spacing:.08em; }
 .petals { position:absolute; inset:0; pointer-events:none; z-index:6; overflow:hidden; }
 .petals i { --i:0; position:absolute; top:-35px; left:var(--left); width:10px; height:15px; background:rgba(235,143,168,.54); border-radius:80% 0 80% 0; opacity:0; }
@@ -82,11 +91,14 @@ h1 { font-size:clamp(3.4rem,7.2vw,7.3rem); line-height:.87; font-weight:400; let
   .cake-body { height:85px; }
   .plate { width:195px; margin-left:-12px; }
   .stella-gift { right:-26%; height:245px; max-width:49vw; opacity:.83; }
-  .sound-button { right:19px; top:18px; padding:8px 11px; }
-  .sound-button span { display:none; }
+  .christmas-link { left:19px; top:18px; padding:0 12px; }
+  .sound-button { right:19px; top:18px; padding:0; width:44px; height:44px; }
+  .sound-button .sound-label { display:none; }
+  .sound-button .sound-icon { font-size:1.2rem; margin:0; }
 }
 
 @media (max-height: 720px) and (min-width: 721px) {
+  .cover { padding-top:88px; }
   .celebration { padding-top:35px; }
   .stage { height:230px; }
   .friend { max-height:190px; }
